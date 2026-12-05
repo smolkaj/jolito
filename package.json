@@ -48,10 +48,10 @@
     "verify:ui": "node scripts/verify-ui.ts"
   },
   "dependencies": {
-    "@capacitor/core": "^8.5.2",
-    "@capacitor/haptics": "^8.0.2",
-    "@capacitor/keyboard": "^8.0.5",
-    "@capacitor/status-bar": "^8.0.3",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/keyboard": "^9.0.0",
+    "@capacitor/status-bar": "^9.0.2",
     "fflate": "^0.8.3",
     "react": "19.3.0",
     "react-dom": "19.3.0",
